@@ -377,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3886-sum-of-sortable-integers](https://github.com/cobrakai07/LeetCode_solutions/tree/master/3886-sum-of-sortable-integers) |
 | [3903-smallest-stable-index-i](https://github.com/cobrakai07/LeetCode_solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/cobrakai07/LeetCode_solutions/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/cobrakai07/LeetCode_solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4010-maximize-alternating-sum-using-swaps](https://github.com/cobrakai07/LeetCode_solutions/tree/master/4010-maximize-alternating-sum-using-swaps) |
 | [4015-weighted-sum-of-a-tree](https://github.com/cobrakai07/LeetCode_solutions/tree/master/4015-weighted-sum-of-a-tree) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/cobrakai07/LeetCode_solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
@@ -1736,6 +1737,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3643-zero-array-transformation-ii](https://github.com/cobrakai07/LeetCode_solutions/tree/master/3643-zero-array-transformation-ii) |
 | [3903-smallest-stable-index-i](https://github.com/cobrakai07/LeetCode_solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/cobrakai07/LeetCode_solutions/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/cobrakai07/LeetCode_solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Strongly Connected Component
 |  |
 | ------- |
