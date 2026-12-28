@@ -1,11 +1,20 @@
 class Solution {
     public void moveZeroes(int[] nums) {
-        int i=0;
-        for(int it = 0; it< nums.length ;it++){
-            if(nums[it]!=0){
-                nums[i++]=nums[it];
+        int fillPointer = 0;
+        int n = nums.length;
+        int movePointer = 0;
+        
+        while(movePointer<n){
+            if(nums[movePointer]!=0){
+                nums[fillPointer++] = nums[movePointer++];
+            }else{
+                movePointer++;
             }
         }
-        while(i<nums.length)nums[i++]=0;
+
+        while(fillPointer<n){
+            nums[fillPointer++]=0;
+        }
+
     }
 }
